@@ -13,7 +13,7 @@ void line(int x0, int y0, int x1, int y1, TGAImage &image, TGAColor color) {
 
 ![](http://www.loria.fr/~sokolovd/cg-course/01-bresenham/img/c3c2ea8819.png)
 
-The snapshot of the code is available [here](https://github.com/ssloy/tinyrenderer/tree/d0703acf18c48f2f7d00e552697d4797e0669ade).
+The snapshot of the code is available [here](https://github.com/mattcodez/tinyrenderer/tree/d0703acf18c48f2f7d00e552697d4797e0669ade).
 
 # Second attempt
 
